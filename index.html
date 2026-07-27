@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> prueba examen </title>
+<style>
+
+img{
+    margin: auto;
+    height:680px;
+    object-fit:cover;
+    cursor:pointer;
+    border-radius:10px;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: #333;
+}
+
+li {
+    position: relative;
+    display: inline-block;
+}
+
+li a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+}
+
+li:hover {
+    background: #555;
+}
+
+li ul {
+    display: none;
+    position: absolute;
+    background: #444;
+    min-width: 180px;
+}
+
+li:hover ul {
+    display: block;
+}
+
+li ul li {
+    display: block;
+}
+</style>
+</head>
+<body>
+
+<ul>
+    <li>
+        <a href="#">Enlaces</a>
+        <ul>
+            <li><a href="https://www.google.com">Google</a></li>
+            <li><a href="pagina2.html">Mi segunda página</a></li>
+        </ul>
+    </li>
+</ul>
+
+<img src="img.jpg">
+
+</body>
+</html>
